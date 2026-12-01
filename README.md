@@ -65,6 +65,7 @@ Espaço para divulgação de projetos open-source brasileiros.
 | [Simple Mask Money](https://github.com/codermarcos/simple-mask-money)                            | JavaScript           |                                                                     |
 | [Zeca - Gestão de Carteiras e Ativos](https://github.com/hugodeaguiar/zeca)                      | JavaScript           | [Site](https://zeca.app.br/)                                        |
 | [pix2qr](https://github.com/ZaMpAdAKiNg/pix2qr)                                                  | JavaScript           |                                                                     |
+| [pix-br](https://github.com/pefalne/pix-br)                                                      | JavaScript           |                                                                     |
 | [Delegua](https://github.com/DesignLiquido/delegua)                                              | TypeScript           |                                                                     |
 | [Poku - Simplificando Testes Automatizados](https://github.com/wellwelwel/poku)                  | TypeScript           | [Documentação](https://poku.io/docs)                                |
 | [SOS-RS](https://github.com/SOS-RS/backend)                                                      | TypeScript           |                                                                     |
