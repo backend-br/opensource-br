@@ -33,7 +33,7 @@ Espaço para divulgação de projetos open-source brasileiros.
 | [Elixir](https://github.com/elixir-lang/elixir)                                                  | Elixir               | [Documentação](https://elixir-lang.org/docs.html/)                   |
 | [Kotlin4Noobs](https://github.com/gustavofreze/kotlin4noobs)                                     | Kotlin               |                                                                     |
 | [webBudget](https://github.com/web-budget)                                                       | Kotlin               | [Site](https://webbudget.com.br)                                    |
-| [Menew](https://github.com/Quost/menew)                                                          | Swift                | [Site](https://menew.web.app/pt/)                                   |
+| [Menew](https://github.com/Quost/menew)                                                          | Swift                | [Site](https://menew.pururucos.com.br/pt)                           |
 | [Vagas pra mim](https://github.com/douglasdcm/search-jobs)                                       | Python               | [Site](https://vagaspramim.onrender.com)                            |
 | [fklearn](https://github.com/nubank/fklearn)                                                     | Python               |                                                                     |
 | [RastreioBot](https://github.com/GabrielRF/RastreioBot)                                          | Python               |                                                                     |
@@ -70,7 +70,7 @@ Espaço para divulgação de projetos open-source brasileiros.
 | [Poku - Simplificando Testes Automatizados](https://github.com/wellwelwel/poku)                  | TypeScript           | [Documentação](https://poku.io/docs)                                |
 | [SOS-RS](https://github.com/SOS-RS/backend)                                                      | TypeScript           |                                                                     |
 | [NoteBlockWorld](https://github.com/OpenNBS/NoteBlockWorld)                                      | TypeScript           | [Site](https://noteblock.world/)                                    |
-| [FakeForge](https://github.com/everpaula/fakeforge-node)                                         | TypeScript           | [Site](https://fakeforge.com.br)                                    |
+| [FakeForge](https://github.com/everpaula/fakeforge-node)                                         | TypeScript           |                                                                     |
 | [KYA Brasil](https://github.com/celfons/kya-brasil)                                             | TypeScript           | [Site](https://kya-br-agents.marcelfons.workers.dev)                 |
 | [logos-bancos-br](https://github.com/rzmt/logos-bancos-br)                                       | TypeScript           | [Galeria](https://rzmt.github.io/logos-bancos-br/)                  |
 | [PixKit](https://github.com/victorvlr/pixkit)                                                    | TypeScript           |                                                                     |
