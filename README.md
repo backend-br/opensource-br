@@ -67,6 +67,7 @@ Espaço para divulgação de projetos open-source brasileiros.
 | [Zeca - Gestão de Carteiras e Ativos](https://github.com/hugodeaguiar/zeca)                      | JavaScript           | [Site](https://zeca.app.br/)                                        |
 | [pix2qr](https://github.com/ZaMpAdAKiNg/pix2qr)                                                  | JavaScript           |                                                                     |
 | [pix-br](https://github.com/pefalne/pix-br)                                                      | JavaScript           |                                                                     |
+| [Salva Site](https://github.com/ricarossetto/salva-site)                                         | JavaScript           | [Download](https://github.com/ricarossetto/salva-site/releases/latest) |
 | [Delegua](https://github.com/DesignLiquido/delegua)                                              | TypeScript           |                                                                     |
 | [Poku - Simplificando Testes Automatizados](https://github.com/wellwelwel/poku)                  | TypeScript           | [Documentação](https://poku.io/docs)                                |
 | [SOS-RS](https://github.com/SOS-RS/backend)                                                      | TypeScript           |                                                                     |
@@ -75,6 +76,7 @@ Espaço para divulgação de projetos open-source brasileiros.
 | [KYA Brasil](https://github.com/celfons/kya-brasil)                                             | TypeScript           | [Site](https://kya-br-agents.marcelfons.workers.dev)                 |
 | [logos-bancos-br](https://github.com/rzmt/logos-bancos-br)                                       | TypeScript           | [Galeria](https://rzmt.github.io/logos-bancos-br/)                  |
 | [PixKit](https://github.com/victorvlr/pixkit)                                                    | TypeScript           |                                                                     |
+| [ViaTempo](https://github.com/ricarossetto/viatempo)                                             | TypeScript           | [Demonstração](https://viatempo.ricarossetto.workers.dev/)          |
 | [Funny algorithms](https://github.com/ReciHub/FunnyAlgorithms)                                   | Múltiplas linguagens |                                                                     |
 | [DuzeruLinux](https://github.com/duzerulinux)                                                    | Múltiplas linguagens |                                                                     |
 | [OSINT Brazuca](https://github.com/osintbrazuca/osint-brazuca)                                   | Múltiplas linguagens |                                                                     |
