@@ -62,6 +62,7 @@ Espaço para divulgação de projetos open-source brasileiros.
 | [Aprenda GO](https://github.com/geiltonxavier/aprenda-go)                                        | Markdown             |                                                                     |
 | [Enegrecer](https://github.com/Enegrecer/enegrecer-web)                                          | Markdown             | [Site](https://enegrecer-e37b3.firebaseapp.com)                     |
 | [Dialetus](https://github.com/mvfsillva/dialetus-service)                                        | JavaScript           |                                                                     |
+|[figsom](https://github.com/luzestrelastarlight-source/figsom)|JavaScript||
 | [Brasil API](https://github.com/BrasilAPI/BrasilAPI)                                             | JavaScript           | [Site](https://brasilapi.com.br)                                    |
 | [Rocket chat](https://github.com/RocketChat/Rocket.Chat)                                         | JavaScript           |                                                                     |
 | [English Talking API](https://github.com/barbosamaatheus/english-talking-api)                    | JavaScript           |                                                                     |
