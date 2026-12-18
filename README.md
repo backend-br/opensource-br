@@ -16,6 +16,7 @@ Espaço para divulgação de projetos open-source brasileiros.
 |--------------------------------------------------------------------------------------------------|----------------------|---------------------------------------------------------------------|
 | [HardInfo](https://github.com/lpereira/hardinfo)                                                 | C                    |                                                                     |
 | [Bancos Brasileiros](https://github.com/GuiBranco/BancosBrasileiros)                             | C#                   | [Documentação](https://guilherme.stracini.com.br/BancosBrasileiros/) |
+| [Sand Web Video Editor](https://github.com/joao003/Sand-Web-Video-Editor)                             | C#                   | [Site](https://www.sandwebvideoeditor.com/) |
 | [CrispyWaffle](https://github.com/GuiBranco/CrispyWaffle)                                        | C#                   | [Documentação](https://guilherme.stracini.com.br/CrispyWaffle/)     |
 | [Weather API](https://github.com/robertoduessmann/weather-api)                                   | Go                   |                                                                     |
 | [Corcel](https://github.com/corcel/corcel)                                                       | PHP                  |                                                                     |
