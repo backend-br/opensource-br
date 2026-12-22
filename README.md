@@ -86,6 +86,7 @@ Espaço para divulgação de projetos open-source brasileiros.
 | [DuzeruLinux](https://github.com/duzerulinux)                                                    | Múltiplas linguagens |                                                                     |
 | [OSINT Brazuca](https://github.com/osintbrazuca/osint-brazuca)                                   | Múltiplas linguagens |                                                                     |
 | [BitChicken](https://github.com/robertvbs/BitChicken)                                            | Múltiplas linguagens |                                                                     |
+| [Par ou Ímpar?](https://github.com/hipogula/parouimpar)                                          | Java |                                                                                     |
 
 <div id='license'></div>
 
