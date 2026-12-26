@@ -82,6 +82,7 @@ Espaço para divulgação de projetos open-source brasileiros.
 | [logos-bancos-br](https://github.com/rzmt/logos-bancos-br)                                       | TypeScript           | [Galeria](https://rzmt.github.io/logos-bancos-br/)                  |
 | [PixKit](https://github.com/victorvlr/pixkit)                                                    | TypeScript           |                                                                     |
 | [ViaTempo](https://github.com/ricarossetto/viatempo)                                             | TypeScript           | [Demonstração](https://viatempo.ricarossetto.workers.dev/)          |
+| [ELYSIUM](https://github.com/ZakWegues/elysium)                                                  | TypeScript           | [Contributing](https://github.com/ZakWegues/elysium/blob/main/CONTRIBUTING.md) |
 | [Funny algorithms](https://github.com/ReciHub/FunnyAlgorithms)                                   | Múltiplas linguagens |                                                                     |
 | [DuzeruLinux](https://github.com/duzerulinux)                                                    | Múltiplas linguagens |                                                                     |
 | [OSINT Brazuca](https://github.com/osintbrazuca/osint-brazuca)                                   | Múltiplas linguagens |                                                                     |
