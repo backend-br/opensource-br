@@ -77,6 +77,7 @@ Espaço para divulgação de projetos open-source brasileiros.
 | [Poku - Simplificando Testes Automatizados](https://github.com/wellwelwel/poku)                  | TypeScript           | [Documentação](https://poku.io/docs)                                |
 | [SOS-RS](https://github.com/SOS-RS/backend)                                                      | TypeScript           |                                                                     |
 | [NoteBlockWorld](https://github.com/OpenNBS/NoteBlockWorld)                                      | TypeScript           | [Site](https://noteblock.world/)                                    |
+| [Guizo](https://github.com/cfigueiroa/guizo) | Rust | [Contribuindo](https://github.com/cfigueiroa/guizo/blob/main/CONTRIBUTING.md), [Site](https://guizo-lang.org) |
 | [FakeForge](https://github.com/everpaula/fakeforge-node)                                         | TypeScript           |                                                                     |
 | [KYA Brasil](https://github.com/celfons/kya-brasil)                                             | TypeScript           | [Site](https://kya-br-agents.marcelfons.workers.dev)                 |
 | [logos-bancos-br](https://github.com/rzmt/logos-bancos-br)                                       | TypeScript           | [Galeria](https://rzmt.github.io/logos-bancos-br/)                  |
