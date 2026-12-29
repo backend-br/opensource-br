@@ -28,6 +28,7 @@ Espaço para divulgação de projetos open-source brasileiros.
 | [Pancake](https://github.com/guibranco/pancake)                                                  | PHP                  | [Documentação](https://guilherme.stracini.com.br/pancake/)          |
 | [py2rs](https://github.com/rochacbruno/py2rs)                                                    | Rust                 |                                                                     |
 | [OpenShoot](https://github.com/RicSchonfelder/OpenShoot)                                         | Rust                 |                                                                     |
+| [OceanoHub Community](https://github.com/rfosete-ai/oceanohub-community)                         | Rust                 | [Site](https://oceanohub.com/apps/oceanohub-community/)             |
 | [Corneta](https://github.com/pitroldev/corneta)                                                   | Rust / TypeScript    | [Site](https://www.corneta.live/en)                                      |
 | [Buddy for OpenTodo](https://github.com/OpenTodoApp/buddy-for-opentodo)                           | Rust / TypeScript    | [Site](https://buddy.open-todo.app/)                                     |
 | [Java4Noobs](https://github.com/paulorievrs/java4noobs)                                          | Java                 |                                                                     |
@@ -84,6 +85,7 @@ Espaço para divulgação de projetos open-source brasileiros.
 | [logos-bancos-br](https://github.com/rzmt/logos-bancos-br)                                       | TypeScript           | [Galeria](https://rzmt.github.io/logos-bancos-br/)                  |
 | [PixKit](https://github.com/victorvlr/pixkit)                                                    | TypeScript           |                                                                     |
 | [ViaTempo](https://github.com/ricarossetto/viatempo)                                             | TypeScript           | [Demonstração](https://viatempo.ricarossetto.workers.dev/)          |
+| [ELYSIUM](https://github.com/ZakWegues/elysium)                                                  | TypeScript           | [Contributing](https://github.com/ZakWegues/elysium/blob/main/CONTRIBUTING.md) |
 | [Funny algorithms](https://github.com/ReciHub/FunnyAlgorithms)                                   | Múltiplas linguagens |                                                                     |
 | [DuzeruLinux](https://github.com/duzerulinux)                                                    | Múltiplas linguagens |                                                                     |
 | [OSINT Brazuca](https://github.com/osintbrazuca/osint-brazuca)                                   | Múltiplas linguagens |                                                                     |
