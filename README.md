@@ -76,6 +76,7 @@ Espaço para divulgação de projetos open-source brasileiros.
 | [pix-br](https://github.com/pefalne/pix-br)                                                      | JavaScript           |                                                                     |
 | [Salva Site](https://github.com/ricarossetto/salva-site)                                         | JavaScript           | [Download](https://github.com/ricarossetto/salva-site/releases/latest) |
 | [calculos-br](https://github.com/contasdalia/calculos-br)                                        | JavaScript           | [npm](https://www.npmjs.com/package/calculos-br)                    |
+| [Ignis Swarm](https://github.com/magalz/ignis-swarm)                                             | JavaScript           | [Contributing](https://github.com/magalz/ignis-swarm/blob/main/CONTRIBUTING.md) |
 | [Delegua](https://github.com/DesignLiquido/delegua)                                              | TypeScript           |                                                                     |
 | [Poku - Simplificando Testes Automatizados](https://github.com/wellwelwel/poku)                  | TypeScript           | [Documentação](https://poku.io/docs)                                |
 | [SOS-RS](https://github.com/SOS-RS/backend)                                                      | TypeScript           |                                                                     |
