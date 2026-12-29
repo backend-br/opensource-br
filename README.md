@@ -28,6 +28,7 @@ Espaço para divulgação de projetos open-source brasileiros.
 | [Pancake](https://github.com/guibranco/pancake)                                                  | PHP                  | [Documentação](https://guilherme.stracini.com.br/pancake/)          |
 | [py2rs](https://github.com/rochacbruno/py2rs)                                                    | Rust                 |                                                                     |
 | [OpenShoot](https://github.com/RicSchonfelder/OpenShoot)                                         | Rust                 |                                                                     |
+| [OceanoHub Community](https://github.com/rfosete-ai/oceanohub-community)                         | Rust                 | [Site](https://oceanohub.com/apps/oceanohub-community/)             |
 | [Corneta](https://github.com/pitroldev/corneta)                                                   | Rust / TypeScript    | [Site](https://www.corneta.live/en)                                      |
 | [Buddy for OpenTodo](https://github.com/OpenTodoApp/buddy-for-opentodo)                           | Rust / TypeScript    | [Site](https://buddy.open-todo.app/)                                     |
 | [Java4Noobs](https://github.com/paulorievrs/java4noobs)                                          | Java                 |                                                                     |
@@ -53,6 +54,7 @@ Espaço para divulgação de projetos open-source brasileiros.
 | [Vault of Loci](https://github.com/erikunha/vault-of-loci)                                       | Python               | [Contributing](https://github.com/erikunha/vault-of-loci/blob/main/.github/CONTRIBUTING.md) |
 | [Interpose Agent](https://github.com/MedusaCloud/interpose-agent)                                | Python               | [Contributing](https://github.com/MedusaCloud/interpose-agent/blob/main/CONTRIBUTING.md) |
 | [b3-ir](https://github.com/StaffeToxic/b3-ir)                                                    | Python               | [Site](https://staffetoxic.github.io/b3-ir/)                        |
+| [Observatório de Taxas](https://github.com/iosbilario/observatorio-taxas)                        | Python               | [Site](https://observatoriodetaxas.tec.br) |
 | [KiddieOS](https://github.com/FrancisBFTC/KiddieOS_Development)                                  | Assembly             |                                                                     |
 | [Awesome-made-by-brazilians](https://github.com/felipefialho/awesome-made-by-brazilians)         | Markdown             | [Site](https://githubbrasil.com/en/)                                 |
 | [Desafios](https://github.com/backend-br/desafios)                                               | Markdown             |                                                                     |
@@ -84,6 +86,7 @@ Espaço para divulgação de projetos open-source brasileiros.
 | [PixKit](https://github.com/victorvlr/pixkit)                                                    | TypeScript           |                                                                     |
 | [ViaTempo](https://github.com/ricarossetto/viatempo)                                             | TypeScript           | [Demonstração](https://viatempo.ricarossetto.workers.dev/)          |
 | [Copia](https://github.com/MAUXII/copia)                                                         | TypeScript           | [Site](https://copiaui.dev)                                         |
+| [ELYSIUM](https://github.com/ZakWegues/elysium)                                                  | TypeScript           | [Contributing](https://github.com/ZakWegues/elysium/blob/main/CONTRIBUTING.md) |
 | [Funny algorithms](https://github.com/ReciHub/FunnyAlgorithms)                                   | Múltiplas linguagens |                                                                     |
 | [DuzeruLinux](https://github.com/duzerulinux)                                                    | Múltiplas linguagens |                                                                     |
 | [OSINT Brazuca](https://github.com/osintbrazuca/osint-brazuca)                                   | Múltiplas linguagens |                                                                     |
