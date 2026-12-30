@@ -89,6 +89,7 @@ Espaço para divulgação de projetos open-source brasileiros.
 | [ViaTempo](https://github.com/ricarossetto/viatempo)                                             | TypeScript           | [Demonstração](https://viatempo.ricarossetto.workers.dev/)          |
 | [Copia](https://github.com/MAUXII/copia)                                                         | TypeScript           | [Site](https://copiaui.dev)                                         |
 | [ELYSIUM](https://github.com/ZakWegues/elysium)                                                  | TypeScript           | [Contributing](https://github.com/ZakWegues/elysium/blob/main/CONTRIBUTING.md) |
+| [Monitor SEFAZ](https://github.com/felipesauer/monitor-sefaz)                                    | TypeScript           | [Site](https://felipesauer.github.io/monitor-sefaz/)                |
 | [Funny algorithms](https://github.com/ReciHub/FunnyAlgorithms)                                   | Múltiplas linguagens |                                                                     |
 | [DuzeruLinux](https://github.com/duzerulinux)                                                    | Múltiplas linguagens |                                                                     |
 | [OSINT Brazuca](https://github.com/osintbrazuca/osint-brazuca)                                   | Múltiplas linguagens |                                                                     |
