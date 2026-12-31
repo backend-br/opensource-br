@@ -18,7 +18,9 @@ Espaço para divulgação de projetos open-source brasileiros.
 | [Bancos Brasileiros](https://github.com/GuiBranco/BancosBrasileiros)                             | C#                   | [Documentação](https://guilherme.stracini.com.br/BancosBrasileiros/) |
 | [Sand Web Video Editor](https://github.com/joao003/Sand-Web-Video-Editor)                             | C#                   | [Site](https://www.sandwebvideoeditor.com/) |
 | [CrispyWaffle](https://github.com/GuiBranco/CrispyWaffle)                                        | C#                   | [Documentação](https://guilherme.stracini.com.br/CrispyWaffle/)     |
+| [Distrodeck](https://github.com/marcelo-roman/distrodeck)                                        | C#                   | [Microsoft Store](https://apps.microsoft.com/detail/9N5KKPGDDBL4)   |
 | [Weather API](https://github.com/robertoduessmann/weather-api)                                   | Go                   |                                                                     |
+| [Jaywalk](https://github.com/marcelo-roman/jaywalk)                                              | Go                   | [Site](https://marceloroman.com.br/projetos/)                       |
 | [Corcel](https://github.com/corcel/corcel)                                                       | PHP                  |                                                                     |
 | [i-Educar](https://github.com/portabilis/i-educar)                                               | PHP                  |                                                                     |
 | [Tainacan](https://github.com/tainacan/tainacan)                                                 | PHP                  |                                                                     |
