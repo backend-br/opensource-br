@@ -38,6 +38,7 @@ Espaço para divulgação de projetos open-source brasileiros.
 | [yoio](https://github.com/bitchballout/yoio-bot) | Java | [Site](https://yoio.is-a.bot/principal) |
 | [Elixir](https://github.com/elixir-lang/elixir)                                                  | Elixir               | [Documentação](https://elixir-lang.org/docs.html/)                   |
 | [Kotlin4Noobs](https://github.com/gustavofreze/kotlin4noobs)                                     | Kotlin               |                                                                     |
+| [LumeCam](https://github.com/pedrommp88-design/central-cameras.)                                | Kotlin               | [Site](https://pedrommp88-design.github.io/central-cameras./)       |
 | [webBudget](https://github.com/web-budget)                                                       | Kotlin               | [Site](https://webbudget.com.br)                                    |
 | [Menew](https://github.com/Quost/menew)                                                          | Swift                | [Site](https://menew.pururucos.com.br/pt)                           |
 | [Vagas pra mim](https://github.com/douglasdcm/search-jobs)                                       | Python               | [Site](https://vagaspramim.onrender.com)                            |
