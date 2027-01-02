@@ -34,7 +34,7 @@ Espaço para divulgação de projetos open-source brasileiros.
 | [Corneta](https://github.com/pitroldev/corneta)                                                   | Rust / TypeScript    | [Site](https://www.corneta.live/en)                                      |
 | [Buddy for OpenTodo](https://github.com/OpenTodoApp/buddy-for-opentodo)                           | Rust / TypeScript    | [Site](https://buddy.open-todo.app/)                                     |
 |[commonpool-doctor](https://github.com/LuanValente/commonpool-doctor)|Java|[Maven Central](https://central.sonatype.com/artifact/io.github.luanvalente/commonpool-doctor-agent/0.3.0)|
- [Java4Noobs](https://github.com/paulorievrs/java4noobs)                                          | Java                 |                                                                     |
+ |[Java4Noobs](https://github.com/paulorievrs/java4noobs)                                          | Java                 |                                                                     |
 | [S File Encryptor](https://github.com/LukeSsnake/S-File-Encryptor)                               | Java                 |    [Google Play](https://play.google.com/store/apps/details?id=com.lukestudio.fileencryptor2) |
 | [yoio](https://github.com/bitchballout/yoio-bot) | Java | [Site](https://yoio.is-a.bot/principal) |
 | [Elixir](https://github.com/elixir-lang/elixir)                                                  | Elixir               | [Documentação](https://elixir-lang.org/docs.html/)                   |
