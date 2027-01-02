@@ -33,6 +33,7 @@ Espaço para divulgação de projetos open-source brasileiros.
 | [OceanoHub Community](https://github.com/rfosete-ai/oceanohub-community)                         | Rust                 | [Site](https://oceanohub.com/apps/oceanohub-community/)             |
 | [Corneta](https://github.com/pitroldev/corneta)                                                   | Rust / TypeScript    | [Site](https://www.corneta.live/en)                                      |
 | [Buddy for OpenTodo](https://github.com/OpenTodoApp/buddy-for-opentodo)                           | Rust / TypeScript    | [Site](https://buddy.open-todo.app/)                                     |
+| [Atlas](https://github.com/codeatlasdev/atlas)                                                   | Rust / TypeScript    | [Site](https://atlas.codeatlas.com.br/pt-br/)                       |
 | [Java4Noobs](https://github.com/paulorievrs/java4noobs)                                          | Java                 |                                                                     |
 | [S File Encryptor](https://github.com/LukeSsnake/S-File-Encryptor)                               | Java                 |    [Google Play](https://play.google.com/store/apps/details?id=com.lukestudio.fileencryptor2) |
 | [yoio](https://github.com/bitchballout/yoio-bot) | Java | [Site](https://yoio.is-a.bot/principal) |
